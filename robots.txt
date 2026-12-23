@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://bojrodev.github.io/sitemap.xml
+Sitemap: https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/sitemap.xml

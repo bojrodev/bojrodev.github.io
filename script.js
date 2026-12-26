@@ -1,27 +1,47 @@
-async function copyCryptoAddr(elementId, button) {
-    const address = document.getElementById(elementId);
-    if (!address) {
-        console.error(`Cannot copy crypto address: element "${elementId}" not found.`);
-        return;
+const root = document.documentElement;
+const themeButton = document.querySelector('#theme');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+function updateThemeControls() {
+    themeButton.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+    themeColor.content = getComputedStyle(root).getPropertyValue('--paper').trim();
+}
+
+updateThemeControls();
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+    if (root.dataset.theme === 'dark') {
+        delete root.dataset.theme;
+    } else {
+        root.dataset.theme = 'dark';
     }
-
-    const originalButtonText = button.textContent;
-    const originalBackgroundColor = address.style.backgroundColor;
-    const originalBorderColor = address.style.borderColor;
-
+    updateThemeControls();
     try {
-        await navigator.clipboard.writeText(address.textContent.trim());
-        button.textContent = 'Copied address!';
-        address.style.backgroundColor = '#f0fdf4';
-        address.style.borderColor = '#bbf7d0';
-    } catch (error) {
-        console.error('Failed to copy crypto address to clipboard.', error);
-        button.textContent = 'Copy failed';
+        localStorage.setItem('theme', root.dataset.theme || 'light');
+    } catch {
+        // The toggle also works when the browser blocks storage.
     }
+});
 
-    window.setTimeout(() => {
-        button.textContent = originalButtonText;
-        address.style.backgroundColor = originalBackgroundColor;
-        address.style.borderColor = originalBorderColor;
-    }, 2000);
+for (const button of document.querySelectorAll('.wallet button')) {
+    const address = button.parentElement.querySelector('code');
+    const label = button.textContent;
+    let reset;
+    button.hidden = false;
+
+    button.addEventListener('click', async () => {
+        clearTimeout(reset);
+        try {
+            await navigator.clipboard.writeText(address.textContent.trim());
+            button.textContent = 'Address copied';
+        } catch {
+            const selection = window.getSelection();
+            const range = document.createRange();
+            range.selectNodeContents(address);
+            selection.removeAllRanges();
+            selection.addRange(range);
+            button.textContent = 'Address selected — copy manually';
+        }
+        reset = setTimeout(() => { button.textContent = label; }, 2500);
+    });
 }

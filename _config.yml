@@ -1,0 +1,7 @@
+# GitHub Pages serves the public portfolio only.
+exclude:
+  - _server
+  - node_modules
+  - package.json
+  - package-lock.json
+  - README.md

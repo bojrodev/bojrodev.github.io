@@ -1,189 +1,209 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" id="top">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Building native Android clients for heavy compute models and fine-tuning LLMs on local hardware.">
-    <title>Bojro — Software Developer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bojrodev — Android Developer &amp; Local AI Projects</title>
+    <meta name="description" content="Explore Bojro’s open-source Android apps and local AI projects, from running Stable Diffusion on a PC to fine-tuning language and image models.">
+    <meta name="author" content="Bojrodev">
+    <meta name="theme-color" content="#faf9f4">
+    <link rel="canonical" href="https://bojrodev.github.io/">
+    <meta name="robots" content="max-image-preview:large">
+    <link rel="sitemap" type="application/xml" href="sitemap.xml">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Bojrodev">
+    <meta property="profile:username" content="bojrodev">
+    <meta property="og:url" content="https://bojrodev.github.io/">
+    <meta property="og:title" content="Bojrodev — Android Developer &amp; Local AI Projects">
+    <meta property="og:description" content="Explore Bojro’s open-source Android apps and local AI projects, from running Stable Diffusion on a PC to fine-tuning language and image models.">
+    <meta property="og:image" content="https://bojrodev.github.io/assets/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bojrodev, Android and local AI developer, with a blue ink drawing of a smiling computer in a meadow">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bojrodev — Android Developer &amp; Local AI Projects">
+    <meta name="twitter:description" content="Explore Bojro’s open-source Android apps and local AI projects, from running Stable Diffusion on a PC to fine-tuning language and image models.">
+    <meta name="twitter:image" content="https://bojrodev.github.io/assets/share.png">
+    <meta name="twitter:image:alt" content="Bojrodev, Android and local AI developer, with a smiling computer in a meadow">
 
-    <!-- Favicon & Manifest Stack -->
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-
-
-    <!-- <link rel="icon" href="profilephoto.webp" type="image/webp"> -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
-
-    <meta property="og:type" content="website">
-    <link rel="canonical" href="https://bojrodev.github.io/">
-    <meta name="robots" content="max-image-preview:large">
-    <meta property="og:url" content="https://bojrodev.github.io/">
-    <meta property="og:site_name" content="Bojrodev">
-    <meta property="og:title" content="Bojro — Developer &amp; AI Builder">
-    <meta property="og:description" content="Building native Android clients for heavy compute models and fine-tuning LLMs on local hardware.">
-    <meta property="og:image" content="https://bojrodev.github.io/profilephoto.webp">
-    <meta property="og:image:width" content="1024">
-    <meta property="og:image:height" content="1024">
-    <meta property="og:image:alt" content="Bojro">
-
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Bojrodev",
-      "alternateName": "Bojro",
-      "url": "https://bojrodev.github.io/"
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://bojrodev.github.io/",
+        "name": "Bojrodev — Android Developer & Local AI Projects",
+        "description": "Explore Bojro’s open-source Android apps and local AI projects, from running Stable Diffusion on a PC to fine-tuning language and image models.",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Bojro",
+            "alternateName": "Bojrodev",
+            "jobTitle": "Software Developer",
+            "image": "https://bojrodev.github.io/profilephoto.webp",
+            "url": "https://bojrodev.github.io/",
+            "sameAs": [
+                "https://github.com/bojrodev",
+                "https://huggingface.co/bojrodev"
+            ],
+            "knowsAbout": ["Android development", "Stable Diffusion", "LLM fine-tuning", "LoRA training"]
+        }
     }
     </script>
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bojro — Developer &amp; AI Builder">
-    <meta name="twitter:description" content="Building native Android clients for heavy compute models and fine-tuning LLMs on local hardware.">
-    <meta name="twitter:image" content="https://bojrodev.github.io/profilephoto.webp">
-    <meta name="twitter:image:alt" content="Bojro">
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+        } catch {}
+    </script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <main class="container">
-        <header class="hero-header">
-            <img src="profilephoto.webp" alt="Bojro" class="avatar">
-            <div class="hero-intro">
-                <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Available for open-source &amp; tools</span>
-                <h1>Bojrodev</h1>
-                <p class="bio">Building native Android clients for heavy compute models and fine-tuning LLMs on local hardware. Minimalist and performance-obsessed.</p>
-                <nav class="social-links" aria-label="Social links">
-                    <a href="https://github.com/bojrodev" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
-                    <a href="https://huggingface.co/bojrodev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Hugging Face</a>
-                    <a href="https://discord.com/users/664515174841057280" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Discord</a>
+    <svg class="symbols" aria-hidden="true" width="0" height="0">
+        <symbol id="external" viewBox="0 0 16 16">
+            <path d="M3 13 13 3M3.5 3H13v9.5"/>
+        </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <a href="#top" class="brand" aria-label="Bojrodev home">
+            <img src="assets/avatar.webp" alt="" width="42" height="42">
+            <span>Bojrodev</span>
+        </a>
+        <nav aria-label="Main">
+            <a href="#work">Work</a>
+            <a href="#toolkit">Toolkit</a>
+            <a href="#support">Support</a>
+            <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21">
+                    <path class="moon" d="M21 13.4A9.3 9.3 0 0 1 10.6 3 9.2 9.2 0 1 0 21 13.4Z"/>
+                    <g class="sun">
+                        <circle cx="12" cy="12" r="4.5"/>
+                        <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/>
+                    </g>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="intro">
+            <div>
+                <h1>Hi, I’m <em>Bojro.<svg viewBox="0 0 225 23" aria-hidden="true" preserveAspectRatio="none">
+                    <path d="M2 16Q78 -3 219 6Q225 7 218 9Q111 5 7 20Q-3 21 2 16Z"/>
+                    <path d="M39 19Q119 6 198 12Q200 14 194 14Q123 11 41 21Z"/>
+                </svg></em></h1>
+                <p>I’m a software developer from Bangladesh. I build Android apps and fine-tune AI models on my own hardware.</p>
+                <nav class="socials" aria-label="Social profiles">
+                    <a href="https://github.com/bojrodev" rel="me">
+                        <img src="assets/github.svg" alt="" width="20" height="20">
+                        GitHub <svg class="arrow" aria-hidden="true"><use href="#external"/></svg>
+                    </a>
+                    <a href="https://huggingface.co/bojrodev" rel="me">
+                        <img src="assets/huggingface.svg" alt="" width="20" height="20">
+                        Hugging Face <svg class="arrow" aria-hidden="true"><use href="#external"/></svg>
+                    </a>
+                    <a href="https://discord.com/users/664515174841057280" rel="me">
+                        <img src="assets/discord.svg" alt="" width="20" height="20">
+                        Discord <svg class="arrow" aria-hidden="true"><use href="#external"/></svg>
+                    </a>
                 </nav>
             </div>
-        </header>
+            <img class="art computer" alt="" width="960" height="640" fetchpriority="high"
+                 src="assets/meadow-960.webp"
+                 srcset="assets/meadow-600.webp 600w, assets/meadow-960.webp 960w, assets/meadow-1440.webp 1440w"
+                 sizes="(max-width: 720px) min(84vw, 390px), (max-width: 1190px) 42vw, 500px">
+        </div>
 
-        <section class="section" aria-labelledby="work-title">
-            <div class="section-heading">
-                <h2 class="section-title" id="work-title">Selected work</h2>
-                <span class="section-kicker">Projects &amp; experiments</span>
-            </div>
-            <div class="bento-grid">
-                <article class="card bento-main">
-                    <div class="card-header">
-                        <h3>Resolver for Android</h3>
-                        <span class="badge badge-active">Active</span>
+        <section id="work" aria-labelledby="work-title">
+            <h2 id="work-title">Selected work</h2>
+            <!-- published-work -->
+            <article class="project">
+                <span class="art phone" aria-hidden="true"></span>
+                <div>
+                    <h3><a href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/">Resolver</a></h3>
+                    <p>An Android client for Stable Diffusion. Run Forge Neo or ComfyUI on your PC and queue images from your phone.</p>
+                    <div class="project-resources">
+                        <a href="https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android/releases/latest">Get the APK</a>
+                        <a href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/getting-started.html">Setup guide</a>
                     </div>
-                    <p>Control Stable Diffusion on your PC from Android. Queue images in Forge Neo, run ComfyUI workflows and follow progress with the screen off.</p>
-                    <div class="tag-row">
-                        <a class="btn btn-primary" href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/">Explore Resolver</a>
-                        <a class="btn btn-secondary" href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/getting-started.html">Setup guide</a>
-                        <a class="btn btn-secondary" href="https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android/releases/latest">Get the APK</a>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <div class="card-header">
-                        <h3>LLM Fine-tunes</h3>
-                        <span class="badge">Local AI</span>
-                    </div>
-                    <p>Local coding models and <a href="https://huggingface.co/bojrodev/BojroPromptMaster_uncensored_v3-8B">PromptMaster v3</a>, an 8B model for writing image prompts in <a href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/magic-prompt.html">Resolver’s Magic Prompt</a>.</p>
-                    <div class="tag-row" aria-label="Technologies">
-                        <span class="tag">Python</span>
-                        <span class="tag">Unsloth</span>
-                        <span class="tag">PyTorch</span>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <div class="card-header">
-                        <h3>SDXL &amp; Flux LoRAs</h3>
-                        <span class="badge">Image AI</span>
-                    </div>
-                    <p>Aesthetic adapter training for Flux and Turbo models, focused on high-fidelity style transfer.</p>
-                    <div class="tag-row" aria-label="Technologies">
-                        <span class="tag">Diffusers</span>
-                        <span class="tag">Kohya_ss</span>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="section" aria-labelledby="stack-title">
-            <div class="section-heading">
-                <h2 class="section-title" id="stack-title">Tech stack</h2>
-                <span class="section-kicker">Tools I work with</span>
-            </div>
-            <div class="card tech-card">
-                <div class="tech-group">
-                    <h3 class="tech-label">Languages &amp; mobile</h3>
-                    <ul class="chip-list">
-                        <li class="chip">JavaScript</li>
-                        <li class="chip">Python</li>
-                        <li class="chip">Java</li>
-                        <li class="chip">Capacitor</li>
-                        <li class="chip">Android</li>
-                    </ul>
                 </div>
-                <div class="tech-group">
-                    <h3 class="tech-label">AI &amp; compute</h3>
-                    <ul class="chip-list">
-                        <li class="chip">PyTorch</li>
-                        <li class="chip">Unsloth</li>
-                        <li class="chip">Llama.cpp</li>
-                        <li class="chip">SDXL</li>
-                        <li class="chip">Flux</li>
-                        <li class="chip">GGUF</li>
-                        <li class="chip">ControlNet</li>
-                    </ul>
+                <a href="https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android" aria-label="Resolver on GitHub">GitHub <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+            </article>
+            <article class="project">
+                <span class="art chip" aria-hidden="true"></span>
+                <div>
+                    <h3>BojroPromptMaster</h3>
+                    <p>An 8B language model I fine-tuned for <a href="https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/magic-prompt.html">Resolver’s Magic Prompt</a>. It turns rough ideas into detailed prompts for SDXL, Flux and Z-Image Turbo.</p>
                 </div>
-            </div>
+                <a href="https://huggingface.co/bojrodev/BojroPromptMaster_uncensored_v3-8B" aria-label="BojroPromptMaster on Hugging Face">Hugging Face <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+            </article>
+            <article class="project">
+                <span class="art prints" aria-hidden="true"></span>
+                <div>
+                    <h3>SDXL &amp; Flux LoRAs</h3>
+                    <p>I train small adapters to carry an illustration style across different subjects without retraining the entire image model.</p>
+                </div>
+                <details class="notes">
+                    <summary>Training notes</summary>
+                    <p>I use Kohya_ss and Diffusers to train LoRAs on local RTX hardware. A LoRA stores just the changes to the base model, so I can swap styles without loading a whole new checkpoint.</p>
+                </details>
+            </article>
+            <!-- end-published-work -->
         </section>
 
-        <section class="section" aria-labelledby="support-title">
-            <div class="section-heading">
-                <h2 class="section-title" id="support-title">Support the work</h2>
-                <span class="section-kicker">SOL · TRX · BNB</span>
-            </div>
-            <p class="section-desc">Open-source tools and models are free. Tips help cover API costs and local training compute.</p>
-            <div class="bento-grid crypto-grid">
-                <article class="card crypto-card">
-                    <div class="card-header">
-                        <h3>Solana</h3>
-                        <span class="badge">SOL</span>
-                    </div>
-                    <img class="crypto-qr" src="solana-qr.png" alt="QR code for Solana wallet address">
-                    <p class="crypto-addr" id="solana-addr">2P2tJX2M8CCSi3pMory5DvARnGPjL6mXKm3u8hzXtbjG</p>
-                    <button class="btn btn-secondary btn-full" type="button" onclick="copyCryptoAddr('solana-addr', this)">Copy Solana address</button>
-                </article>
+        <div class="more">
+            <section id="toolkit" aria-labelledby="toolkit-title">
+                <h2 id="toolkit-title">Toolkit</h2>
+                <dl>
+                    <dt>Development</dt>
+                    <dd>JavaScript, Python, Java, Android, Capacitor</dd>
+                    <dt>Local AI</dt>
+                    <dd>PyTorch, Unsloth, llama.cpp, GGUF</dd>
+                    <dt>Image generation</dt>
+                    <dd>Forge Neo, ComfyUI, ControlNet, Diffusers, Kohya_ss</dd>
+                </dl>
+            </section>
 
-                <article class="card crypto-card">
-                    <div class="card-header">
-                        <h3>Tron</h3>
-                        <span class="badge">TRX</span>
-                    </div>
-                    <img class="crypto-qr" src="tron-qr.png" alt="QR code for Tron wallet address">
-                    <p class="crypto-addr" id="tron-addr">TU3AyDWxJYCLiXB78ArEsgXXpgt58DdhYg</p>
-                    <button class="btn btn-secondary btn-full" type="button" onclick="copyCryptoAddr('tron-addr', this)">Copy Tron address</button>
-                </article>
-
-                <article class="card crypto-card">
-                    <div class="card-header">
-                        <h3>BNB Smart Chain</h3>
-                        <span class="badge">BSC</span>
-                    </div>
-                    <img class="crypto-qr" src="bnb-qr.png" alt="QR code for BNB Smart Chain wallet address">
-                    <p class="crypto-addr" id="bnb-addr">0xdE8bCA755960c09e9fA5431a6DcB0be3cEAC806f</p>
-                    <button class="btn btn-secondary btn-full" type="button" onclick="copyCryptoAddr('bnb-addr', this)">Copy BNB Smart Chain address</button>
-                </article>
-            </div>
-        </section>
-
-        <footer>
-            <p>© 2026 Bojro. Built with care.</p>
-        </footer>
+            <section id="support" aria-labelledby="support-title">
+                <h2 id="support-title">Support my work</h2>
+                <p>My tools and models are free to use. Tips help cover API costs and GPU time.</p>
+                <div class="wallets" data-nosnippet>
+                    <details name="wallet">
+                        <summary>Solana <small>SOL</small></summary>
+                        <div class="wallet">
+                            <img src="solana-qr.png" alt="QR code for my Solana address" width="164" height="164" loading="lazy">
+                            <code id="solana-addr">2P2tJX2M8CCSi3pMory5DvARnGPjL6mXKm3u8hzXtbjG</code>
+                            <button type="button" aria-describedby="solana-addr" aria-live="polite" hidden>Copy Solana address</button>
+                        </div>
+                    </details>
+                    <details name="wallet">
+                        <summary>Tron <small>TRX</small></summary>
+                        <div class="wallet">
+                            <img src="tron-qr.png" alt="QR code for my Tron address" width="164" height="164" loading="lazy">
+                            <code id="tron-addr">TU3AyDWxJYCLiXB78ArEsgXXpgt58DdhYg</code>
+                            <button type="button" aria-describedby="tron-addr" aria-live="polite" hidden>Copy Tron address</button>
+                        </div>
+                    </details>
+                    <details name="wallet">
+                        <summary>BNB Smart Chain <small>BSC</small></summary>
+                        <div class="wallet">
+                            <img src="bnb-qr.png" alt="QR code for my BNB Smart Chain address" width="164" height="164" loading="lazy">
+                            <code id="bnb-addr">0xdE8bCA755960c09e9fA5431a6DcB0be3cEAC806f</code>
+                            <button type="button" aria-describedby="bnb-addr" aria-live="polite" hidden>Copy BNB Smart Chain address</button>
+                        </div>
+                    </details>
+                </div>
+            </section>
+        </div>
     </main>
 
-    <script src="script.js"></script>
+    <footer>
+        <span>© 2026 Bojrodev</span>
+        <a href="#top">Back to top <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14V2m-5 5 5-5 5 5"/></svg></a>
+    </footer>
 </body>
 </html>

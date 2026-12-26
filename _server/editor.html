@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <title>Selected work — Bojrodev</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="goatomiboss/admin.css">
+    <script defer src="goatomiboss/editor.js"></script>
+</head>
+<body>
+    <header>
+        <a href="./" class="brand" aria-label="Bojrodev home">
+            <img src="assets/avatar.webp" alt="" width="42" height="42">
+            <span>Bojrodev</span>
+        </a>
+        <nav aria-label="Admin">
+            <a href="./" target="_blank" rel="noopener">View portfolio <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+            <form action="goatomiboss/logout" method="post">
+                <button type="submit">Sign out</button>
+            </form>
+        </nav>
+    </header>
+    <main class="editor">
+        <section id="published" aria-labelledby="published-heading">
+            <div class="list-heading">
+                <h1 id="published-heading" tabindex="-1">Selected <em>work.</em></h1>
+                <button id="add" class="primary" type="button" disabled><span aria-hidden="true">+</span> Add work</button>
+            </div>
+            <p role="status" id="status">Loading projects…</p>
+            <div id="list"></div>
+        </section>
+        <section id="composer" hidden aria-labelledby="editor-heading">
+            <h1 id="editor-heading"><span>Add</span> <em>work.</em></h1>
+            <div class="workspace">
+            <form id="project" method="post" action="goatomiboss/work" enctype="multipart/form-data">
+                <label for="image">Image</label>
+                <div class="drop">
+                    <input id="image" type="file" name="image" accept="image/png,image/webp,image/jpeg" required aria-describedby="formats">
+                    <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 16V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/>
+                    </svg>
+                    <div>
+                        <strong id="filename">Choose an image or drop it here</strong>
+                        <small id="formats">PNG, JPEG or WebP up to 5 MB</small>
+                    </div>
+                </div>
+                <label for="title">Title</label>
+                <input id="title" name="title" maxlength="80" placeholder="Project name" required>
+                <label for="description">Description</label>
+                <textarea id="description" name="description" maxlength="480" rows="4" placeholder="What did you build? What can people do with it?" required></textarea>
+                <fieldset>
+                    <legend>Project action</legend>
+                    <label><input type="radio" name="action" value="url" checked> Link</label>
+                    <label><input type="radio" name="action" value="notes"> Expandable notes</label>
+                </fieldset>
+                <div class="link-fields">
+                    <div id="link-field">
+                        <label for="url">Link</label>
+                        <input id="url" type="url" name="url" maxlength="2048" required placeholder="https://" pattern="https?://.+" title="Include https:// or http://">
+                    </div>
+                    <div id="notes-field" hidden>
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" name="notes" rows="5" maxlength="2000" required disabled></textarea>
+                    </div>
+                    <div>
+                        <label for="label">Link name</label>
+                        <input id="label" name="label" maxlength="32" required placeholder="GitHub">
+                    </div>
+                </div>
+                <p id="error" class="error" role="alert"></p>
+                <div class="actions">
+                    <button class="primary" type="submit">Publish work ↑</button>
+                    <button id="cancel" type="button">Cancel</button>
+                </div>
+            </form>
+            <aside>
+                <section class="preview" aria-labelledby="preview-heading">
+                    <h2 id="preview-heading">Live preview</h2>
+                    <div class="preview-image">
+                        <span id="original" hidden aria-hidden="true"></span>
+                        <img id="thumbnail" alt="" hidden>
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <rect x="6" y="10" width="48" height="40" rx="4"/>
+                            <circle cx="19" cy="22" r="4"/>
+                            <path d="m6 42 12-10 7 5 13-13 16 15"/>
+                        </svg>
+                    </div>
+                    <h3 id="project-title">Project name</h3>
+                    <p id="project-description">Your description will appear here as you type.</p>
+                    <a id="project-link" target="_blank" rel="noopener noreferrer"><span>Project link</span>
+                        <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg>
+                    </a>
+                    <details class="preview-notes" hidden>
+                        <summary>Training notes</summary>
+                        <p></p>
+                    </details>
+                </section>
+                <p class="hint"></p>
+            </aside>
+            </div>
+        </section>
+    </main>
+    <dialog aria-labelledby="remove-title">
+        <form method="dialog">
+            <h2 id="remove-title">Delete project?</h2>
+            <p></p>
+            <div>
+                <button value="cancel" autofocus>Cancel</button>
+                <button class="remove" value="remove">Delete</button>
+            </div>
+        </form>
+    </dialog>
+</body>
+</html>

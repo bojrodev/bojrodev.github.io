@@ -1,5 +1,13 @@
 # Bojrodev portfolio
 
+## Live site
+
+The public site is [bojrodev.github.io](https://bojrodev.github.io/). The [admin entry point](https://bojrodev.github.io/goatomiboss) redirects to the hosted sign-in page. Sign in there to change published projects. The Worker stores records in D1 and uploaded thumbnails in R2. Only the published feed and project images are public. The portfolio loads the feed on page load and when a tab becomes visible again. The original HTML entries serve as a fallback when JavaScript or the hosted service is unavailable.
+
+The Node server below runs independently for local development. Its database does not sync with production.
+
+## Local architecture
+
 The public portfolio is a single page. The Node server renders Selected work from SQLite. The first startup imports the three original entries below any existing uploads. The import runs once, so deleted projects stay deleted. Opening [index.html](index.html) directly or publishing to a static host shows only the original fallback content.
 
 ## Local use
